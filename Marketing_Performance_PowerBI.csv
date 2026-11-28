@@ -1,0 +1,21 @@
+Campaign_ID,Campaign_Name,Channel,Report_Week,Spend,Impressions,Clicks,Conversions,Revenue
+1,Instagram Reels,Instagram,Week 1,5000,100000,2500,100,30000
+1,Instagram Reels,Instagram,Week 2,5500,110000,2750,110,33000
+1,Instagram Reels,Instagram,Week 3,6000,120000,3000,105,31500
+1,Instagram Reels,Instagram,Week 4,6500,125000,3250,130,39000
+2,Facebook Feed,Facebook,Week 1,4000,80000,1600,64,19200
+2,Facebook Feed,Facebook,Week 2,4200,82000,1640,70,21000
+2,Facebook Feed,Facebook,Week 3,4500,85000,1700,68,20400
+2,Facebook Feed,Facebook,Week 4,4800,90000,1800,81,24300
+3,Google Search,Google,Week 1,6000,50000,3000,150,45000
+3,Google Search,Google,Week 2,6200,52000,3120,156,46800
+3,Google Search,Google,Week 3,6500,54000,3240,162,48600
+3,Google Search,Google,Week 4,6800,56000,3360,168,50400
+4,Influencer Ads,Influencer,Week 1,3000,60000,900,30,9000
+4,Influencer Ads,Influencer,Week 2,3200,62000,930,35,10500
+4,Influencer Ads,Influencer,Week 3,3500,65000,975,39,11700
+4,Influencer Ads,Influencer,Week 4,3800,68000,1020,41,12300
+5,Email Marketing,Email,Week 1,1000,20000,2000,120,24000
+5,Email Marketing,Email,Week 2,1100,22000,2200,132,26400
+5,Email Marketing,Email,Week 3,1200,24000,2400,144,28800
+5,Email Marketing,Email,Week 4,1300,26000,2600,156,31200
